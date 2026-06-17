@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Omara Emmanuel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Omara Emmanuel</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact" style="padding-top: 2rem;">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p style="text-align: center; font-size: 1.1rem; color: #555; margin-bottom: 2rem;">I'd love to hear from you. Feel free to reach out with any questions or comments!</p>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div style="margin-top: 4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center;">
+                <div>
+                    <h4 style="color: #3498db; margin-bottom: 0.5rem;">Email</h4>
+                    <p><a href="mailto:omara@example.com" style="color: #555;">omara@example.com</a></p>
+                </div>
+                <div>
+                    <h4 style="color: #3498db; margin-bottom: 0.5rem;">Social Media</h4>
+                    <p>
+                        <a href="#" style="color: #555; margin: 0 0.5rem;">Twitter</a> • 
+                        <a href="#" style="color: #555; margin: 0 0.5rem;">LinkedIn</a> • 
+                        <a href="#" style="color: #555; margin: 0 0.5rem;">GitHub</a>
+                    </p>
+                </div>
+                <div>
+                    <h4 style="color: #3498db; margin-bottom: 0.5rem;">Location</h4>
+                    <p>Worldwide</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Omara Emmanuel. All rights reserved.</p>
+            <p>Crafted with passion | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Show success message
+            alert(`Thank you, ${name}! Your message has been received. I'll get back to you soon at ${email}.`);
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>
